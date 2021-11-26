@@ -1,4 +1,4 @@
-1. delete .git folder in dist
+1. npm run build
 2. cd dist
 3. git init
 4. git remote add origin https://github.com/SaConway/minimal-productivity-apps.git
